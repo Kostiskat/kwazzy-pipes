@@ -20,5 +20,5 @@ The project is already built and you can download it directly in the ``\bin\`` f
 
 ## Project Requirements
 1. Use the [SGG library](https://github.com/cgaueb/sgg) for window and graphics management.
-2. Use the needed OOP patterns for different sprites and game objects
+2. Use the needed OOP patterns for different sprites and game objects.
 3. **Must** use a polymorphic graph structure for the game logic.
