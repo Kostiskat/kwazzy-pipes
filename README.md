@@ -1,7 +1,7 @@
 # **Kwazzy Pipes**
 3rd semester | Final project for University Course "Introduction to Programming with C++"
 
-Inspired from the popular game "Pipe-Mania"
+Inspired from the popular game "Pipe-Mania".
 
 
 
